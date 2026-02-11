@@ -181,7 +181,7 @@ const GameScreen: React.FC<GameScreenProps> = ({
       {/* Header */}
       <div className="game-header">
         <div className="question-counter fade-in">
-          <span>Pregunta {gameState.currentQuestionIndex + 1} de 15</span>
+          <span>Pregunta {gameState.currentQuestionIndex + 1} de 5</span>
         </div>
         <div className="current-prize fade-in">
           <span className="prize-label">Coronas actuales:</span>

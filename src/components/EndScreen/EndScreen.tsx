@@ -50,7 +50,7 @@ const EndScreen: React.FC<EndScreenProps> = ({
 
     return {
       questionsAnswered: score,
-      totalQuestions: 15,
+      totalQuestions: 5,
       guaranteedPrize,
       finalPrize:
         score > 0 ? (hasWon ? finalPrize : guaranteedPrize) : "👑 0 Coronas",
